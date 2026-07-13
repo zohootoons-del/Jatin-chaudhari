@@ -1,0 +1,6 @@
+{
+  "name": "Jatin File Manager Pro",
+  "description": "Premium Material 3 glassmorphic file manager with fluid animations, custom tools, beautiful storage metrics, and a clean modern aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
